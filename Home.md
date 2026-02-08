@@ -11,23 +11,19 @@ WikiOracle is an open research effort to explore how large language models might
 
 A defining requirement is that users should be able to ask the system to *justify its conclusions strictly within a declared set of trusted sources*. This makes claims explainable, inspectable, and contestable by humans.
 
-## Suggested Wiki Topics
+## Contents
 
+- ** Installation **
+  - [[Git and Make]]
 - **Architecture**
   - Grounding model
   - RAG pipeline
-  - Online learning constraints
-- **xAI & Safety**
-  - Source-grounded justification
-  - Failure modes and mitigations
-- **Design Experiments**
-  - NanoChat extensions
+  - Online learning
+  - Trust sets
+- **Experiments in Truth**
+  - Epistemic grounding
+  - Test sets for Truth
   - Symbolic / syntactic approaches
-- **Community Feedback**
-  - Critiques, counterarguments, and alternatives
-- **Governance**
-  - What counts as a “trusted source”
-  - How trust sets evolve over time
 - **Spiritual aspects of AI**
   - [[Shamatha Speech]]
 
