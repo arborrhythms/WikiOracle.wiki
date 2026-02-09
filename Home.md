@@ -13,7 +13,7 @@ A defining requirement is that users should be able to ask the system to *justif
 
 ## Contents
 
-- ** Installation **
+- **Installation**
   - [[Git and Make]]
 - **Architecture**
   - Grounding model
