@@ -1,10 +1,8 @@
 ## How to Install
 
-0. To prepare the light sail for research machines, do this:
+0. To prepare the light sail for research machines, do at least this:
 ```
-   sudo apt install python3-pip
-   sudo pip install uv 
-   sudo apt install python3-dev
+   sudo apt install git
 ```
 
 1. **Clone the repository with submodules**:
@@ -13,24 +11,7 @@
    cd WikiOracle
 ```
 
-   If you already cloned without `--recursive`, initialize submodules:
+2. **Build the project, non-GPU dry-run**:
 ```bash
-   git submodule update --init --recursive
-```
-
-2. **Build the project**:
-```bash
-   make setup
-```
-
-3. **Verify installation**:
-```bash
-   make test
-```
-
-## Development
-
-To update submodules to latest:
-```bash
-git submodule update --remote
+   make some
 ```
