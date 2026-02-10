@@ -4,7 +4,7 @@
 ```
    sudo apt install python3-pip
    sudo pip install uv 
-   sudo python3-dev
+   sudo apt install python3-dev
 ```
 
 1. **Clone the repository with submodules**:
