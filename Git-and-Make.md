@@ -1,5 +1,11 @@
 ## How to Install
 
+0. To prepare the light sail for research machines, do this:
+```sudo apt install python3-pip
+   sudo pip install uv 
+   sudo python3-dev
+```
+
 1. **Clone the repository with submodules**:
 ```bash
    git clone --recursive https://github.com/arborrhythms/WikiOracle.git
