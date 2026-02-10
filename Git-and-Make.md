@@ -8,10 +8,10 @@
 1. **Clone the repository with submodules**:
 ```bash
    git clone --recursive https://github.com/arborrhythms/WikiOracle.git
-   cd WikiOracle
 ```
 
 2. **Build the project, non-GPU dry-run**:
 ```bash
+   cd WikiOracle
    make some
 ```
